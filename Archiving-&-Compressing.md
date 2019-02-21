@@ -2,7 +2,8 @@
 
 position yourself in the folder mementar:
 ``` bash
-mkdir build & cd build
+mkdir build
+cd build
 cmake ../src/archiving_compressing/
 make
 ```
